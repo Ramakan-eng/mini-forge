@@ -155,7 +155,7 @@ def _mock_decision(letter):
                                      "claim_number": "[CLAIM_NUMBER]", "date_of_service": "[DATE_OF_SERVICE]",
                                      "reason": f"Denial categorised as {category} per {sop}"})
     if category == "medical_necessity":
-        appeal = ("draft_appeal", {"patient_name": "[PATIENT_NAME]", "member_id": "[MEMBER_ID]",
+        appeal = ("draft_appeal", {"category": category, "patient_name": "[PATIENT_NAME]", "member_id": "[MEMBER_ID]",
                                    "claim_number": "[CLAIM_NUMBER]", "date_of_service": "[DATE_OF_SERVICE]",
                                    "letter_text": "We request reconsideration of claim [CLAIM_NUMBER] for "
                                                   "[PATIENT_NAME] (member [MEMBER_ID]), date of service "
